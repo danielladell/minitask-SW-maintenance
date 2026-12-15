@@ -7,12 +7,20 @@ def add_task(tasks, title):
 def count_tasks(tasks):
     return len(tasks)
 
+def remove_task(tasks, title):
+    if title not in tasks:
+        return False
+
+    tasks.remove(title)
+    return True
+
 def show_tasks(tasks):
     for number, title in enumerate(tasks, start=1):
         print(f"{number}. {title}")
 
 def search_tasks(tasks, keyword):
     return [t for t in tasks if keyword.lower() in t.lower()]
+
 
 if __name__ == "__main__":
     tasks = []
