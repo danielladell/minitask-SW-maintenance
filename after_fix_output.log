@@ -1,0 +1,16 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.15.1, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\dania\AppData\Local\Programs\Python\Python315\python.exe
+cachedir: .pytest_cache
+rootdir: D:\SWE\Software Maintenance\MiniTask
+plugins: anyio-4.16.0, platformdirs-4.13.5
+collecting ... collected 7 items
+
+test_minitask.py::test_add_task_stores_title PASSED                      [ 14%]
+test_minitask.py::test_count_tasks_returns_number PASSED                 [ 28%]
+test_minitask.py::test_remove_existing_task_returns_true PASSED          [ 42%]
+test_minitask.py::test_add_task_rejects_empty_title PASSED               [ 57%]
+test_minitask.py::test_add_task_rejects_spaces_only PASSED               [ 71%]
+test_minitask.py::test_add_task_trims_spaces PASSED                      [ 85%]
+test_minitask.py::test_remove_missing_task PASSED                        [100%]
+
+============================== 7 passed in 0.05s ==============================
